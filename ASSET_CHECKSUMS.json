@@ -1,0 +1,17 @@
+[
+  {
+    "name": "RELEASE_RECONSTRUCTED.zip",
+    "bytes": 1397358749,
+    "sha256": "28580bce00eea07a8bedb1818584090be80a1ade780ad3e9fa29ba219685e849"
+  },
+  {
+    "name": "REVIEW_BUNDLE.zip",
+    "bytes": 4422184,
+    "sha256": "3ab6c1456343bdfb5e78c25f168849dcb21a3507875f19afca7c67d0d35c6931"
+  },
+  {
+    "name": "POSTHOC_COMMON_STATE_ADDENDUM.zip",
+    "bytes": 25427050,
+    "sha256": "f1e137cbeb4c0b5074f52b7bd8ff67933f4a83efecabc69d0ec75c5390581b62"
+  }
+]

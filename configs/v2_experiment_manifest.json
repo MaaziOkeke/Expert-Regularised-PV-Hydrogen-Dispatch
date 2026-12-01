@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0",
+  "status": "APPROVAL_REQUIRED_AFTER_R0_R1",
+  "model_config": "configs/env.json",
+  "datasets": ["data/pv.csv", "data/load.csv"],
+  "training_seeds": [0, 1, 2, 3, 4],
+  "evaluation_seeds": [5, 6, 7, 8, 9],
+  "horizon_hours": 8760,
+  "required_before_execution": [
+    "clean_git_worktree",
+    "run_manifest",
+    "supervisor_approval"
+  ],
+  "required_for_every_controller_result": [
+    "checkpoint_hashes",
+    "config_hashes",
+    "code_hashes",
+    "dataset_hashes",
+    "git_commit",
+    "command",
+    "seeds",
+    "horizon_hours"
+  ],
+  "gates": {
+    "R0": "complete_pending_validation",
+    "R1": "complete_pending_validation",
+    "retraining": "blocked",
+    "rule_frontier": "blocked"
+  }
+}

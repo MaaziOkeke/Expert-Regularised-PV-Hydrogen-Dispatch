@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "gate": "R4-causality-audit",
+  "created_utc": "2026-11-05T08:01:00.101300+00:00",
+  "execution_commit": "0e7f7b047903f9f82c4fef20c95cd59b00a625b7",
+  "forecast_rule": "forecast(t+h) = observed(t+h-24*ceil(h/24)), h=1,...,48",
+  "index_audit": {
+    "rows": 420480,
+    "expected_rows": 420480,
+    "source_index_gt_t_count": 0,
+    "formula_mismatch_count": 0,
+    "minimum_source_index": -23,
+    "maximum_source_minus_t": 0,
+    "passed": true
+  },
+  "index_log_path": "V2_R4_FORECAST_INDEX_LOG.csv",
+  "index_log_sha256": "0abef4f9a731430a80bcd0c85c5c88b9b581060cb93d875a2bc15148af544d25",
+  "counterfactual_action_audit": {
+    "method": "For every held-out seed and every t, preserve all realized state/data through t, permute all actual PV/load after t, and resolve the previous-day MPC first action.",
+    "seeds": [
+      5,
+      6,
+      7
+    ],
+    "results": [
+      {
+        "seed": 5,
+        "hours_tested": 8760,
+        "future_randomized_hours": 8759,
+        "realized_state_immutability_checks": 8760,
+        "solver_tolerance": 1e-08,
+        "maximum_action_difference": 0.0,
+        "maximum_p_el_difference_kW": 0.0,
+        "maximum_p_fc_difference_kW": 0.0,
+        "mismatch_count": 0,
+        "first_mismatch": null,
+        "baseline_solver_failures": 0,
+        "counterfactual_solver_failures": 0,
+        "runtime_seconds": 834.8827485996298,
+        "passed": true
+      },
+      {
+        "seed": 6,
+        "hours_tested": 8760,
+        "future_randomized_hours": 8759,
+        "realized_state_immutability_checks": 8760,
+        "solver_tolerance": 1e-08,
+        "maximum_action_difference": 0.0,
+        "maximum_p_el_difference_kW": 0.0,
+        "maximum_p_fc_difference_kW": 0.0,
+        "mismatch_count": 0,
+        "first_mismatch": null,
+        "baseline_solver_failures": 0,
+        "counterfactual_solver_failures": 0,
+        "runtime_seconds": 829.2756913001649,
+        "passed": true
+      },
+      {
+        "seed": 7,
+        "hours_tested": 8760,
+        "future_randomized_hours": 8759,
+        "realized_state_immutability_checks": 8760,
+        "solver_tolerance": 1e-08,
+        "maximum_action_difference": 0.0,
+        "maximum_p_el_difference_kW": 0.0,
+        "maximum_p_fc_difference_kW": 0.0,
+        "mismatch_count": 0,
+        "first_mismatch": null,
+        "baseline_solver_failures": 0,
+        "counterfactual_solver_failures": 0,
+        "runtime_seconds": 835.4566436000168,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "future_realized_state_audit": {
+    "future_degradation_read": false,
+    "future_soc_read": false,
+    "future_constraint_read": false,
+    "future_disturbance_read": false,
+    "details": {
+      "degradation": "Only current env.d is read; horizon d_upper is computed from current d, static alpha values, and decision index.",
+      "soc": "Only current env.soc is read; future tank energy is a MILP decision variable.",
+      "constraints": "Power, efficiency, ramp, capacity, reserve and terminal limits are static model functions/parameters evaluated from current or projected conservative degradation.",
+      "disturbances": "Previous-day sources use observed_exogenous(index) with index <= t; current-state uses only index t."
+    },
+    "realized_state_immutability_checks": 26280,
+    "passed": true
+  },
+  "all_causality_tests_passed": true
+}

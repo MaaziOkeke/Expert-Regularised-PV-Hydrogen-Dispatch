@@ -1,0 +1,38 @@
+{
+  "version": "stage4-frozen-v2-central-2026-10-29",
+  "integral": {
+    "K_P": 0.0,
+    "K_I": 0.05,
+    "K_D": 0.0
+  },
+  "pid": {
+    "K_P": 0.1,
+    "K_I": 0.05,
+    "K_D": 0.0
+  },
+  "budgets": {
+    "soc": 0.0,
+    "shed": 0.005
+  },
+  "lambda_max": 100.0,
+  "derivative_smoothing": 0.9,
+  "rationale": "All tested gain combinations are empirically equivalent on both baseline (N=50) and constrained (N=20) surfaces: reward spread <= 0.0352 (0.34% of |reward|), shed spread <= 0.0125 kWh. Criteria 1-4 (saturation, variance, overshoot, interventions) do not differentiate the tested grid. Per supervisory criterion 5, selected central grid values: K_I=0.05 (integral), and K_P=0.10, K_I=0.05, K_D=0.00 (PID). K_D=0.00 is chosen so PID reduces to PI on Q1-Q4; if PID does not demonstrate advantage over integral-only in Stage 4, the derivative term is not claimed as a contribution.",
+  "source_tunings": {
+    "baseline": {
+      "path": "C:\\Users\\admin\\CONTINUAL\\results\\critics\\pid_gains_baseline.json",
+      "N": 50
+    },
+    "constrained": {
+      "path": "C:\\Users\\admin\\CONTINUAL\\results\\critics\\pid_gains_constrained.json",
+      "N": 20
+    }
+  },
+  "surface_evidence": {
+    "baseline_flat": true,
+    "constrained_flat": true,
+    "baseline_pid_reward_spread": 0.011156218306247467,
+    "baseline_pid_shed_spread": 0.012488821391403171,
+    "constrained_pid_reward_spread": 0.035192584090539825,
+    "constrained_pid_shed_spread": 0.0
+  }
+}

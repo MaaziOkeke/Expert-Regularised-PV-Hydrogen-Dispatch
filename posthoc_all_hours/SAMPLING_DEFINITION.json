@@ -1,0 +1,15 @@
+{
+  "label": "POST-HOC all-clock-hours diagnostic; separate from frozen midnight selection",
+  "rule": "first chronological saved pre-state in each policy_id \u00d7 chronology \u00d7 clock_hour \u00d7 SOC-bin \u00d7 prior-mode stratum; no action-distance or performance selection",
+  "SOC_bins": [
+    "<.20",
+    "[.20,.25)",
+    "[.25,.35)",
+    "[.35,.50)",
+    ">=.50"
+  ],
+  "prior_mode": "EL if previous_el>1e-6; FC if previous_fc>1e-6; idle otherwise",
+  "conditions": "source exogenous surplus/deficit at tolerance1e-9 kW; SOC bands; prior operating mode; clock hour",
+  "weighting": "selected-state descriptive means; not annual occupancy-weighted or population estimates; overlapping conditions not independent",
+  "low_inventory": "preSOC<.25; learner source policies labelled separately; no fabricated below-reserve states"
+}

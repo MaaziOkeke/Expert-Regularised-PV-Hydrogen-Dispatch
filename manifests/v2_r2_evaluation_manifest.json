@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.0",
+  "purpose": "R2 identical full-year paired evaluation",
+  "approved_parent_commit": "d73b19c8210bf252fd7222529b16508e3347e93c",
+  "environment_config": "configs/env.json",
+  "environment_config_sha256": "e0805be8fa4871cb8cbfa9056142c158e3bf2d112500809e243409f41c772dbb",
+  "controller_order": [
+    "FixedExpert",
+    "BCStatic",
+    "LagPI",
+    "EA-PI-PPO"
+  ],
+  "training_seeds": [
+    5,
+    6,
+    7
+  ],
+  "pairing": "controller seed s is evaluated on the same seed-s scenario",
+  "pass_criteria": {
+    "physical_violations": 0,
+    "ea_eens_wins_required": "3/3 seeds versus LagPI",
+    "ea_mean_curtailment": "no greater than LagPI",
+    "ea_reward_wins_required": "3/3 seeds versus LagPI",
+    "minimum_mean_eens_reduction_fraction": 0.25,
+    "catastrophic_ea_seed": "EENS >5% of annual load, non-finite reward, or any physical violation",
+    "complete_reproducibility": true
+  },
+  "scenarios": [
+    {
+      "seed": 5,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "a88b444e37aa1a736730127e5ef516592f0ee67ed5a9bf05d145fa66a228a3e0",
+      "load_series_sha256": "50844689066a39f43dbb2256ae0e56571d434dfe7e51b3a613101b9f1028efa9",
+      "pv_load_series_sha256": "fcd207e7325dc68b8d2667ba8c91723f2dfd1d0269d729fbf48e2c64ff6c2795",
+      "pv_kwh": 1154643.1098776641,
+      "load_kwh": 306752.59163180715
+    },
+    {
+      "seed": 6,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "746047a51179894a4f7ad5eecb21e54feccf464116563d83fc3028f1be4fac40",
+      "load_series_sha256": "dd0cbdf8a9bc7039c287ee108fa169e7ce11d5caab52eee73174b910329f0eb9",
+      "pv_load_series_sha256": "022f2ba49336a745e1815f55f32027cd8cf052dc5db4da1c7da5b9e48611c656",
+      "pv_kwh": 1154956.197120082,
+      "load_kwh": 306491.4963826411
+    },
+    {
+      "seed": 7,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "cdb79b0423dc30dba4ea526f3db327b26879b3b9751217f3d4bf492e74d67e88",
+      "load_series_sha256": "310b4667dba1f1dfbb7ef9f71729135167e20b5a913ff697f856dc83ab5d7626",
+      "pv_load_series_sha256": "9497a5469942d86a93be0749a1447d7f8eb625be46d33b9bc4a554bfc4c75358",
+      "pv_kwh": 1152619.7389465885,
+      "load_kwh": 306683.05485338194
+    }
+  ],
+  "manifest_sha256": "8fbcc6d5c6943ba6e546c9fa58dc250b5167f58aa42b1c78365a33b082c2886b"
+}

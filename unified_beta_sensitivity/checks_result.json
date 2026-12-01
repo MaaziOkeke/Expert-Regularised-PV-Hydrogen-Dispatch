@@ -1,0 +1,13 @@
+{
+  "cold_warm_student_optimizer_streams_exact": true,
+  "teacher_loading_leaves_training_streams_unchanged": true,
+  "fixed_batch_reward_cost_PPO_critic_identical_all_betas": true,
+  "positive_beta_independent_MSE_loss_gradient_scaling": true,
+  "max_gradient_decomposition_error": 5.587935447692871e-09,
+  "zero_vs_disabled_exact_gradients_optimizer_updates_rng": true,
+  "repeat_fixed_batch_update_exact": true,
+  "fixed_update_logging_exact": true,
+  "96_transition_integration_logging_outputs_parameters_optimizers_rng_exact": true,
+  "teacher_frozen": true,
+  "permutation_schedule_update_indexed": true
+}

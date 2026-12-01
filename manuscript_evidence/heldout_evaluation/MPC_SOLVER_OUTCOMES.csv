@@ -1,0 +1,11 @@
+chronology_seed,solver_calls,solver_failures,fallback_actions,status_counts,annual_runtime_seconds
+10001,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",157.85571459995117
+10002,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",191.07414689997677
+10003,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",208.04713800002355
+10004,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",247.65540150005836
+10005,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",255.1938092999626
+10006,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",236.65605629992206
+10007,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",235.6118314000778
+10008,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",170.05778799997643
+10009,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",166.85537860007025
+10010,8760,0,0,"{""Optimization terminated successfully. (HiGHS Status 7: Optimal)"": 8760}",168.41020300006494

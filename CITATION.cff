@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this reproducibility repository and the associated manuscript."
+title: "Expert-Regularised Constrained Reinforcement Learning for PV–Hydrogen Microgrid Dispatch: A Reliability–Curtailment Assessment"
+type: software
+authors:
+  - name: "Okeke Uzondu Henry"
+  - name: "Chukwu Chidi Daniel"
+  - name: "Peter Lyimo"
+  - name: "Ejike Stanley Chukwunenye"

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "crc_all_members": true,
+  "sha256_all_members": true,
+  "members": 790,
+  "zip_sha256": "be5ab01bb661e449c3a56213767e8075c5cbb78ccc11e585a84a4c8615b3b3ed",
+  "evaluations": 330
+}

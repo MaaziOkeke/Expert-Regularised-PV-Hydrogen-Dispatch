@@ -1,0 +1,100 @@
+{
+  "base_commit": "bb34a16afadad978eb765fde30aee2433763237b",
+  "cases": [
+    {
+      "seed": 5,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "a88b444e37aa1a736730127e5ef516592f0ee67ed5a9bf05d145fa66a228a3e0",
+      "load_series_sha256": "50844689066a39f43dbb2256ae0e56571d434dfe7e51b3a613101b9f1028efa9",
+      "pv_load_series_sha256": "fcd207e7325dc68b8d2667ba8c91723f2dfd1d0269d729fbf48e2c64ff6c2795",
+      "pv_kwh": 1154643.1098776641,
+      "load_kwh": 306752.59163180715
+    },
+    {
+      "seed": 6,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "746047a51179894a4f7ad5eecb21e54feccf464116563d83fc3028f1be4fac40",
+      "load_series_sha256": "dd0cbdf8a9bc7039c287ee108fa169e7ce11d5caab52eee73174b910329f0eb9",
+      "pv_load_series_sha256": "022f2ba49336a745e1815f55f32027cd8cf052dc5db4da1c7da5b9e48611c656",
+      "pv_kwh": 1154956.197120082,
+      "load_kwh": 306491.4963826411
+    },
+    {
+      "seed": 7,
+      "hours": 8760,
+      "initial_soc": 0.5,
+      "initial_degradation": 0.0,
+      "pv_series_sha256": "cdb79b0423dc30dba4ea526f3db327b26879b3b9751217f3d4bf492e74d67e88",
+      "load_series_sha256": "310b4667dba1f1dfbb7ef9f71729135167e20b5a913ff697f856dc83ab5d7626",
+      "pv_load_series_sha256": "9497a5469942d86a93be0749a1447d7f8eb625be46d33b9bc4a554bfc4c75358",
+      "pv_kwh": 1152619.7389465885,
+      "load_kwh": 306683.05485338194
+    }
+  ],
+  "controllers": [
+    "EA-PI-PPO",
+    "LagPI",
+    "BCStatic",
+    "MPC-PreviousDay"
+  ],
+  "files": {
+    "V2_R4_FROZEN_CONFIGS.json": "e1c989e05916803af3d4c7a5ab3fd102e8a554c230ff4dd39d69ec12c056383b",
+    "V2_R4_RESULTS.json": "6aa02104e6aca931d85e76a5c22bbf51dde8d4277af09c959b3a72455f05cbb4",
+    "V2_R4_RUN_MANIFEST.json": "69c7762bb6c63a786bb78ebac6dde56faca197a3e6c2335c3feadc8db43845aa",
+    "agents/cl_methods.py": "defdb7eaccc199b7d9d441bc3500e0c9cd0efbc74f6fc6269254e3a33b4715b9",
+    "agents/mpc_v2_controller.py": "9598a809b2eb9b5a59e28a3863befedb7ae5b0705ef065e7d201996008f862e2",
+    "agents/policy.py": "7b1186b0e9ba589aae142f1ed08ce4e4f90846a886fde69e139d49daddef2af4",
+    "agents/ppo_q1_arms.py": "8d0ce16d4feda1e201cbc75be1de23ae32982e53c47a63c9e4907cb08fe5f843",
+    "agents/ppo_stage4_arms.py": "918395d618d1fae29a2abde997246c7e8db4d7ca0df361c4f7b76d6cf1fc958f",
+    "agents/safety_layers.py": "7e6437b01eb0418bb5d0d0096efa04fb43eece3de35fe0978e708d907644cfc6",
+    "agents/safety_memory.py": "e5a589c394dde7842eeaedfdab90756edeced161553f5e2aeacfbac8f2c6b241",
+    "annual_logging_replay/REPLAY_EVENT_DEFINITIONS.md": "e3e93b82500fdaedac162fb64970cabe7327210c63df6e4a3a1d8beb1c720696",
+    "annual_logging_replay/REPLAY_PROTOCOL.md": "8f699b926d407df8e4fafe2a8ba97ebe90a6e46f192e03e41bf5ac37d4f839cb",
+    "annual_logging_replay/replay.py": "ab6ba792b0cce415dc904a1a7279fe1190509dda31941d114b9e8266472667e3",
+    "baselines/degradation_aware_rule.py": "f59dca73ae809e7de10f4ce5ce826016091ecb862ebf616abba139d3d1016a89",
+    "baselines/rule_based.py": "2dc388ea14eb256eaf9befa3a2c5f84e9d823173eb5fa121ba907b5c1358e479",
+    "configs/env.json": "e0805be8fa4871cb8cbfa9056142c158e3bf2d112500809e243409f41c772dbb",
+    "correction_experiment_r2/CORRECTION_RESULTS.json": "f50e0dde6390cea4b3179c32d135c8dc27eaaafac8147ded3cd446d6bc9ed565",
+    "correction_experiment_r2/checkpoints/EA-PI-PPO_seed5.pt": "9e94a7de9d863aee3c6294a7020ec7c833ec8d167eabe88f7f3f71abf8156c60",
+    "correction_experiment_r2/checkpoints/EA-PI-PPO_seed6.pt": "534619a720d5a6ac2aaa2163bcf7cd3e5825ccfe4b275641cb4e1e356d69d227",
+    "correction_experiment_r2/checkpoints/EA-PI-PPO_seed7.pt": "3e190ee1ba034fb3228a4827a043cfbc877a47668383d11f5f8bae6dbeb6379c",
+    "correction_experiment_r2/checkpoints/LagPI_seed5.pt": "5093adf12e5e111b27724716f0598dcf5a2f234310597349dc4c46a23cbc43bf",
+    "correction_experiment_r2/checkpoints/LagPI_seed6.pt": "83b0768848ac537dfd2610c28e48c5c040a74a24628331bf4c7bddc16ef8ba71",
+    "correction_experiment_r2/checkpoints/LagPI_seed7.pt": "506d610a5757429b5169d2f6ac8934be38b9b5e71872c408c265f1fdcdefc20b",
+    "data/load.csv": "6e5a19f8b106db5862b620c626efdf020bbbb15f4f4617de2ba71f85e1f16881",
+    "data/pv.csv": "49ed5475c44abb9235a9c669a7a77671a333f8c8e42d4d2deeef638c66474bba",
+    "envs/degradation.py": "93f1a9e843bafd481dd1a30ae88ce749156ffae68ca40210109fb0d16bc1249f",
+    "envs/h2_microgrid.py": "c0828ec86e36f522772c42ad061de42fb1082c5f1fa6dc3200270915d13f6b76",
+    "envs/safety.py": "023ad6cdb727af0cadd68231c7842295eea410828f63db578db688a24b7119bd",
+    "experiments/audit_v2_r4_causality.py": "a2d1f3698f0f0afe5ce3d8650ab323e4947b905ce43f20e69ebed7e9e7c6a616",
+    "experiments/run_v2_r4.py": "fa2344d98c549be555d8ac60c1e893cf220bfbe942f2d5b9674ff142adc05e30",
+    "manifests/v2_r2_evaluation_manifest.json": "04bb616d26b2f9cde888fecc87c7c95700fb2883958952a2f5fafe724c0ae728",
+    "requirements-v2.lock": "09082b67afdbb63e77e032be3ef777d0a78ebf11731d2272dcaacb5ac2c84484",
+    "results/bc/bc_policy_seed0.pt": "b74c2aa3d833a2f49e47cc87b2bafbfc2e3365396063d875adc52c2d3bf8bd68",
+    "results/critics/reward_critic.pt": "2d5f9511e600776a67fe24f0c0dfd9eac47e1b9d0d7eea3985328aa522fd9064",
+    "results/critics/shed_critic.pt": "71aa73c4fd7a24d6292755ce1ec7ddf70f7b0058fb413c08a8a2a6d1a3350a22",
+    "results/critics/soc_critic.pt": "827e520ed02baff627f77bf79b65e1f468cb11c631b79cebd6689123c7e6c08a"
+  },
+  "initial_state": {
+    "soc": 0.5,
+    "d": 0,
+    "previous_el": 0,
+    "previous_fc": 0
+  },
+  "tolerances": {
+    "short_absolute": 1e-08,
+    "annual_absolute": 1e-05,
+    "annual_relative": 1e-08,
+    "soc_absolute": 1e-08,
+    "lole_exact": true
+  },
+  "environment": "andes==2.0.0\nannotated-types==0.7.0\nasttokens==3.0.2\ncertifi==2026.5.20\nchardet==7.7.0\ncharset-normalizer==3.4.7\ncloudpickle==3.1.2\ncolorama==0.4.6\ncomm==0.2.3\ncontourpy==1.3.3\ncycler==0.12.1\ndeepdiff==8.6.2\ndill==0.4.1\net_xmlfile==2.0.0\nexecuting==2.3.0\nFarama-Notifications==0.0.4\nfilelock==3.25.2\nfonttools==4.62.1\nfsspec==2026.3.0\ngeojson==3.3.0\ngymnasium==1.2.3\nh5py==3.16.0\nidna==3.18\niniconfig==2.3.0\nipython==9.17.1\nipython_pygments_lexers==1.1.1\nipywidgets==8.1.9\njedi==0.20.1\nJinja2==3.1.6\njupyterlab_widgets==3.0.17\nkiwisolver==1.5.0\nkvxopt==1.3.3.3\nllvmlite==0.47.0\nMarkupSafe==3.0.3\nmatlabengine==24.1\nmatplotlib==3.10.8\nmatplotlib-inline==0.2.2\nmpmath==1.3.0\nmultiprocess==0.70.19\nmypy_extensions==1.1.0\nnetworkx==3.6.1\nnumba==0.65.1\nnumpy==2.3.5\nopenpyxl==3.1.5\norderly-set==5.5.0\npackaging==25.0\npandapower==3.4.0\npandas==2.3.3\npandera==0.26.1\nparso==0.8.7\npathos==0.3.5\npillow==12.2.0\npluggy==1.6.0\npox==0.3.7\nppft==1.7.8\nprompt_toolkit==3.0.53\npsutil==7.2.2\nPuLP==3.3.0\npure_eval==0.2.4\npvlib==0.15.1\npydantic==2.13.4\npydantic_core==2.46.4\nPygments==2.20.0\npyparsing==3.3.2\nPYPOWER==5.1.19\npytest==9.1.1\npython-dateutil==2.9.0.post0\npytz==2026.2\nPyYAML==6.0.3\nrequests==2.34.2\nscipy==1.16.3\nsix==1.17.0\nstable_baselines3==2.8.0\nstack-data==0.6.3\nsympy==1.14.0\ntexttable==1.7.2\ntorch==2.11.0\ntqdm==4.67.3\ntraitlets==5.16.1\ntypeguard==4.5.2\ntyping-inspect==0.9.0\ntyping-inspection==0.4.2\ntyping_extensions==4.15.0\ntzdata==2026.1\nurllib3==2.7.0\nwcwidth==0.9.4\nwidgetsnbextension==4.0.16\nxlsxwriter==3.3.1\n",
+  "commands": [
+    "python annual_logging_replay/replay.py freeze",
+    "python annual_logging_replay/replay.py run"
+  ]
+}
